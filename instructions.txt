@@ -1,0 +1,9 @@
+Krok po kroku:
+1. Na GitHub utwórz puste repo i wgraj wszystko z tej paczki (ważne: folder .github w katalogu głównym).
+2. Dodaj sekrety (Settings → Secrets and variables → Actions):
+   - ANDROID_KEYSTORE_B64        ← Base64 Twojego .jks (jeden, długi wiersz)
+   - ANDROID_KEYSTORE_PASSWORD   ← hasło do keystore
+   - ANDROID_KEY_ALIAS           ← np. drzemki
+   - ANDROID_KEY_PASSWORD        ← hasło do aliasu
+3. Actions → Build Signed Flutter APK → Run workflow.
+4. Po zakończeniu pobierz artefakt 'drzemki-apk' → app-release.apk i zainstaluj na telefonie.
